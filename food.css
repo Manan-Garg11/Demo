@@ -1,0 +1,202 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  font-family: hello;
+}
+
+.a{
+    font-size: 48px !important;
+    
+    font-family: 'Arial', sans-serif !important;
+    font-weight: bold;
+    text-decoration: none;
+    
+
+}
+.n-text {
+    font-size: 20px !important;
+    font-weight: 600;
+    text-decoration: underline;
+    color: #fff !important;
+    
+}
+.see{
+    color: #77e2e1;
+    font-size: 16px !important;
+    font-weight: 600;
+    margin-top: 20px !important;
+}
+.drop1{
+    position: absolute;
+    top: 40px;
+    left: 0;
+    
+    color: #fff;
+    background-color: #000;
+    padding: 20px;
+    z-index: 1000;
+    border-radius: 10px;
+    display: none;
+    cursor: pointer;
+        width: max-content;
+            text-align: left;
+}
+.fst{
+   
+    position: relative;
+    color: #fff;
+
+    cursor: pointer;
+}
+.drop1 li{
+    list-style: none;
+    margin-top: 10px ;
+    
+}
+.drop1 ul{
+    padding: 0;
+    margin: 0;
+        text-align: left;
+}
+.fst:hover .drop1{
+    display: block;
+    
+}
+
+.hero{
+    position: relative;
+    width: 100%;
+    height: 700px;
+    background-color: #000;
+    overflow: hidden;
+}
+.img-fluid{
+    aspect-ratio: 16/9;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    background: linear-gradient(to right, rgba(0,0,0,0.9),rgba(255,255,255,0)), url('https://img.sndimg.com/food/image/upload/f_auto,c_thumb,q_55,w_1280,ar_16:9/v1/img/recipes/30/08/1/uaSpHBwtSIuQpcHZKQeu_0S9A0050.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    
+}
+.ban-t{
+    position: absolute;
+    top: 250px;
+    left: 100px;
+    z-index: 2;
+    
+}
+.ban-t h2{
+    font-size: 48px;
+    color: #fff;
+    font-weight: 600;
+    
+}
+.ban-t button{
+    padding: 10px 20px;
+    background-color: #d5ee46;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    margin-top:15px ;
+}
+.c-top{
+    display: flex;
+    gap: 10px;
+
+}
+.c-img{
+    border-radius: 50%;
+}
+.c-top a{
+    text-decoration: none;
+    
+}
+.c-bottom{
+    color:grey;
+    margin-top: 20px;
+    height: 20vh;
+}
+.c-bottom img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+.s-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+.s-top a{
+    text-decoration: none;
+    }
+  .c-card{
+    width: 400px;
+    padding: 20px;
+    border-radius: 10px;
+  }  
+  .c-tme{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+  }
+  .c-sec{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    flex-wrap: wrap;
+  }
+  .pro-list-1{
+    position: relative;
+    
+  }
+.pro-list-1 img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+    filter: brightness(0.8);
+  }
+  .card-detail{
+    position: absolute;
+    top: 110px;
+    left: 10px;
+    color: #fff;
+    z-index: 10;
+
+  }
+    .card-detail h3{
+        font-size: 32px;
+        font-weight: 600;
+        text-decoration: none;
+
+    }
+    .card-detail h5{
+        font-size: 14px;
+        font-weight: 600;
+        text-decoration: none;
+        text-transform: uppercase;
+
+    }
+  
+    .bran img{
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+.bran div{
+    font-size: 26px;
+    
+   
+    
+    text-align: center;
+}
